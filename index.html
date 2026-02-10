@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>mewww 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: pink;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+    }
+    .yes { background: #ff4d6d; color: white; }
+    .no { background: #555; color: white; }
+
+    video {
+      width: 100%;
+      margin-top: 20px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Will you be my Valentine? 💘</h1>
+
+    <button class="yes" onclick="playYes()">Yes 💕</button>
+    <button class="no" onclick="playNo()">No 💔</button>
+
+    <video id="yesVideo" controls>
+      <source src="yes.mp4" type="video/mp4">
+    </video>
+
+    <video id="noVideo" controls>
+      <source src="no.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <script>
+    function playYes() {
+      document.getElementById("noVideo").style.display = "none";
+      const yesVid = document.getElementById("yesVideo");
+      yesVid.style.display = "block";
+      yesVid.play();
+    }
+
+    function playNo() {
+      document.getElementById("yesVideo").style.display = "none";
+      const noVid = document.getElementById("noVideo");
+      noVid.style.display = "block";
+      noVid.play();
+    }
+  </script>
+
+</body>
+</html>
